@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.local
+# 注意：不要排除 public/mediapipe/ —— 手势模型 wasm 必须进仓库
